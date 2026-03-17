@@ -1,8 +1,6 @@
 import { ValidationPipe } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module';
-import { createDatabase } from 'typeorm-extension';
-import { DataSourceOptions } from 'typeorm';
 
 async function bootstrap() {
   
